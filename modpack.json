@@ -1,0 +1,9 @@
+{
+  "name": "deadfrin neoforge 1.21.1 client",
+  "version": "1.2.2",
+  "minecraft": "1.21.1",
+  "loader": "neoforge",
+  "loaderVersion": "21.1.267",
+  "channel": "release",
+  "formatVersion": 1
+}
